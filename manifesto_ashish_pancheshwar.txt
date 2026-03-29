@@ -1,0 +1,20 @@
+============================================================
+MY OPEN SOURCE MANIFESTO
+Generated on: 29 March 2026
+By: ashish_pancheshwar
+============================================================
+
+Every day, I use python, and it reminds me that open source
+is built on sharing and trust.
+
+To me, freedom means Learning. In software, that means I
+should have the right to use, study, and improve the tools
+that I depend on.
+
+If I build student app, I would like to share it openly so that
+others can learn from it, improve it, and use it to create
+something even better.
+
+Open source is not just code. It is a way of helping others
+and building technology together.
+============================================================
