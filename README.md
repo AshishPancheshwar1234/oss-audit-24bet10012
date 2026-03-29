@@ -3,7 +3,7 @@
 ## Student Details
 - **Name:** Ashish Pancheshwar
 - **Registration Number:** 24BET10012
-- **Slot:** B22
+- **Slot:** E22
 - **Chosen Software:** Python
 
 ## Project Description
